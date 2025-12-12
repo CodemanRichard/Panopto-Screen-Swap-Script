@@ -9,4 +9,6 @@ A script that swaps the display of primary and secondary screen for video platfo
 
 3. Modify the `@match` on top of script to whatever sites you want to use this script
 
-4. Activate the script in Tampermonkey and start using it
+4. Activate the script in Tampermonkey
+
+5. When watching video, first enter fullscreen, then enter 'c' on keyboard to swap screens
